@@ -1,0 +1,6 @@
+{
+  "name": "Rimuru AI Chatbot",
+  "description": "Chatbot AI cerdas berbasis web yang dapat merangkum, menganalisis, dan mencari informasi. Dilengkapi fitur Temp Mail dari mail.tm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
